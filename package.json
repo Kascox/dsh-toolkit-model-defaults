@@ -1,0 +1,46 @@
+{
+  "name": "dsh-toolkit-model-defaults",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Use medium reasoning effort by default when a model supports it.",
+  "engines": {
+    "dsh": "0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Kascox/dsh-toolkit-model-defaults#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kascox/dsh-toolkit-model-defaults.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kascox/dsh-toolkit-model-defaults/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "model-defaults"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
